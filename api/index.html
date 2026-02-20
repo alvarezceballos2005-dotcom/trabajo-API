@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Rick & Morty Explorer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Rick & Morty Explorer</h1>
+      <p>Explora los personajes del multiverso</p>
+    </header>
+
+    <section class="filters">
+      <input type="text" id="search" placeholder="Buscar personaje..." />
+
+      <select id="status">
+        <option value="">Todos</option>
+        <option value="alive">Vivo</option>
+        <option value="dead">Muerto</option>
+        <option value="unknown">Desconocido</option>
+      </select>
+
+      <button onclick="buscar()">Buscar</button>
+    </section>
+
+    <div id="loader" class="loader hidden"></div>
+
+    <section id="characters" class="grid"></section>
+
+    <div class="pagination">
+      <button id="prev">← Anterior</button>
+      <button id="next">Siguiente →</button>
+    </div>
+
+    <footer>
+      <p>Proyecto API - Rick and Morty</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
